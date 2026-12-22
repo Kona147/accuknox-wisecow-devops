@@ -1,4 +1,3 @@
-cat <<'EOF' > .github/workflows/ci-cd.yaml
 name: Build, Push & Deploy Wisecow
 
 on:
