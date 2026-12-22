@@ -58,4 +58,3 @@ else
   log_report "FAILURE: Backup upload failed with exit code ${UPLOAD_STATUS}."
   exit 1
 fi
-EOF
