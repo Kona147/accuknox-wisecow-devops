@@ -55,8 +55,3 @@ jobs:
           kubectl set image deployment/wisecow-deployment \
             wisecow=${{ secrets.DOCKERHUB_USERNAME }}/wisecow:${{ github.sha }}
           kubectl rollout status deployment/wisecow-deployment
-EOF
-
-git add .github/workflows/ci-cd.yaml
-git commit -m "Fix workflow if condition and add buildx setup"
-git push origin main
