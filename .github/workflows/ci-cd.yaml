@@ -53,5 +53,4 @@ jobs:
           kubectl apply -f k8s/ingress.yaml
           kubectl set image deployment/wisecow-deployment \
             wisecow=${{ secrets.DOCKERHUB_USERNAME }}/wisecow:${{ github.sha }}
-          kubectl rollout status deployment/wisecow-deployment${{ github.sha }}
           kubectl rollout status deployment/wisecow-deployment
