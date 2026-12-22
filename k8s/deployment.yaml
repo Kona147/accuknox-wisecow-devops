@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: wisecow
-          image: <your-dockerhub-username>/wisecow:latest
+          image: isr143/wisecow:latest
           imagePullPolicy: Always
           ports:
             - containerPort: 4499
