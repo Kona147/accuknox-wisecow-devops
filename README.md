@@ -15,7 +15,9 @@ This repository is set to **Public** (resolving the assessment prompt's private 
   - `deployment.yaml`
   - `service.yaml`
   - `ingress.yaml`
-- `scripts/` — Automation scripts (including `backup.sh`)
+- `scripts/` — Automation scripts:
+  - `backup.sh`
+  - `system_health.sh`
 
 ## CI/CD Pipeline
 
