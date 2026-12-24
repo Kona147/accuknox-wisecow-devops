@@ -1,4 +1,3 @@
-cat <<'EOF' > scripts/backup.sh
 #!/usr/bin/env bash
 set -uo pipefail
 
